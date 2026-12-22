@@ -1,0 +1,143 @@
+{
+  "success": true,
+  "data": {
+    "responseArray": [
+      {
+        "connection": {
+          "asn_number": 7922,
+          "asn_org": "Comcast Cable Communications, LLC",
+          "connection_type": "Cable/DSL",
+          "domain": "comcast.net",
+          "isp": "Comcast Cable",
+          "org": "Comcast Cable"
+        },
+        "currency": {
+          "code": "USD",
+          "name": "US Dollar",
+          "name_plural": "US dollars",
+          "symbol": "$"
+        },
+        "flag": {
+          "flag_Icon": "🇺🇸",
+          "flag_unicode": "U+1F1FA U+1F1F8"
+        },
+        "geoLocation": {
+          "accuracy_radius": 10,
+          "capital": "Washington",
+          "city": "Los Altos",
+          "continent": "North America",
+          "continentCode": "NA",
+          "country": "United States",
+          "countryCode": "US",
+          "dial_code": "+1",
+          "is_in_eu": false,
+          "latitude": 37.3793,
+          "longitude": -122.12,
+          "postal_Code": "94022",
+          "region": "California",
+          "regionCode": "CA"
+        },
+        "ip": "76.102.11.203",
+        "success": true,
+        "timezone": {
+          "abbr": "PST",
+          "current_time": "2026-12-21T18:31:06-08:00",
+          "is_dst": false,
+          "offset": -28800,
+          "time_zone": "America/Los_Angeles",
+          "utc": "-08:00"
+        },
+        "userAgent": {
+          "browser": {
+            "name": "Other",
+            "version": "Unknown"
+          },
+          "cpu": {
+            "architecture": "Unknown"
+          },
+          "device": {
+            "model": "Unknown",
+            "type": "desktop",
+            "vendor": "Unknown"
+          },
+          "engine": {
+            "name": "Unknown",
+            "version": "Unknown"
+          },
+          "os": {
+            "name": "Other",
+            "version": "Unknown"
+          }
+        }
+      },
+      {
+        "connection": {
+          "asn_number": 13335,
+          "asn_org": "Cloudflare, Inc.",
+          "connection_type": "Corporate",
+          "domain": null,
+          "isp": "Cloudflare",
+          "org": "Cloudflare"
+        },
+        "currency": null,
+        "flag": {
+          "flag_Icon": null,
+          "flag_unicode": null
+        },
+        "geoLocation": {
+          "accuracy_radius": null,
+          "capital": null,
+          "city": null,
+          "continent": null,
+          "continentCode": null,
+          "country": null,
+          "countryCode": null,
+          "dial_code": null,
+          "is_in_eu": true,
+          "latitude": null,
+          "longitude": null,
+          "postal_Code": null,
+          "region": null,
+          "regionCode": null
+        },
+        "ip": "1.1.1.1",
+        "success": true,
+        "timezone": {
+          "abbr": null,
+          "current_time": null,
+          "is_dst": null,
+          "offset": null,
+          "time_zone": null,
+          "utc": null
+        },
+        "userAgent": {
+          "browser": {
+            "name": "Other",
+            "version": "Unknown"
+          },
+          "cpu": {
+            "architecture": "Unknown"
+          },
+          "device": {
+            "model": "Unknown",
+            "type": "desktop",
+            "vendor": "Unknown"
+          },
+          "engine": {
+            "name": "Unknown",
+            "version": "Unknown"
+          },
+          "os": {
+            "name": "Other",
+            "version": "Unknown"
+          }
+        }
+      },
+      {
+        "ip": "192.168.0.1",
+        "message": "Reserved range/Invalid IP address",
+        "success": false
+      }
+    ]
+  }
+}

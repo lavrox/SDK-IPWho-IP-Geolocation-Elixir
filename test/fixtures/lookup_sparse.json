@@ -1,0 +1,65 @@
+{
+  "success": true,
+  "data": {
+    "ip": "1.1.1.1",
+    "geoLocation": {
+      "continent": null,
+      "continentCode": null,
+      "country": null,
+      "countryCode": null,
+      "capital": null,
+      "region": null,
+      "regionCode": null,
+      "city": null,
+      "postal_Code": null,
+      "dial_code": null,
+      "is_in_eu": true,
+      "latitude": null,
+      "longitude": null,
+      "accuracy_radius": null
+    },
+    "timezone": {
+      "time_zone": null,
+      "abbr": null,
+      "offset": null,
+      "is_dst": null,
+      "utc": null,
+      "current_time": null
+    },
+    "flag": {
+      "flag_Icon": null,
+      "flag_unicode": null
+    },
+    "currency": null,
+    "connection": {
+      "asn_number": 13335,
+      "asn_org": "Cloudflare, Inc.",
+      "isp": "Cloudflare",
+      "org": "Cloudflare",
+      "domain": null,
+      "connection_type": "Corporate"
+    },
+    "userAgent": {
+      "browser": {
+        "name": "Other",
+        "version": "Unknown"
+      },
+      "engine": {
+        "name": "Unknown",
+        "version": "Unknown"
+      },
+      "os": {
+        "name": "Other",
+        "version": "Unknown"
+      },
+      "device": {
+        "type": "desktop",
+        "vendor": "Unknown",
+        "model": "Unknown"
+      },
+      "cpu": {
+        "architecture": "Unknown"
+      }
+    }
+  }
+}
