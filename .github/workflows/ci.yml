@@ -1,0 +1,66 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  # Required check: full run on the newest Elixir and OTP the package is developed on.
+  test:
+    name: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: erlef/setup-beam@v1
+        with:
+          elixir-version: "1.18"
+          otp-version: "27"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            deps
+            _build
+          key: mix-${{ runner.os }}-1.18-27-${{ hashFiles('mix.lock') }}
+      - run: mix deps.get
+      - run: mix format --check-formatted
+      - run: mix compile --warnings-as-errors
+      - run: mix test
+      - run: mix hex.audit
+      - name: Docs build without warnings
+        run: |
+          mix docs 2>&1 | tee docs.log
+          ! grep -i "warning" docs.log
+      - name: Hex package builds
+        run: mix hex.build --unpack -o "$RUNNER_TEMP/hexpkg"
+
+  # Required check: the lowest Elixir the package says it supports (mix.exs: ~> 1.15).
+  compat:
+    name: compat
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: erlef/setup-beam@v1
+        with:
+          elixir-version: "1.15"
+          otp-version: "26"
+      - run: mix deps.get
+      - run: mix test
+
+  # Keys and personal data must never be committed.
+  no-secrets:
+    name: no-secrets
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Block key files and key-looking values
+        run: |
+          if git ls-files | grep -E '(^|/)(\.env[^/]*|.*\.key|.*\.pem|apikey\.txt)$'; then
+            echo "A key or env file is tracked."; exit 1
+          fi
+          if git grep -nE -i '(api[_-]?key|x-api-key)["'"'"' ]*[:=] *["'"'"'][A-Za-z0-9_.-]{20,}'; then
+            echo "A value that looks like an API key is in the repo."; exit 1
+          fi
